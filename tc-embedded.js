@@ -126,7 +126,8 @@ function ignite() {
     iframe.src = buildEmbeddedUrl();
     iframe.id = "template-chooser-embedded-iframe";
     iframe.allow = "clipboard-write";
-    iframe.sandbox = "allow-same-origin allow-popups allow-scripts allow-forms";
+    iframe.sandbox =
+      "allow-same-origin allow-popups allow-scripts allow-forms allow-popups-to-escape-sandbox";
     $iframeContainer.innerHTML = "";
     $iframeContainer.appendChild(iframe);
   }
