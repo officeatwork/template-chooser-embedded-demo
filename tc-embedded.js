@@ -127,7 +127,7 @@ function ignite() {
     iframe.id = "template-chooser-embedded-iframe";
     iframe.allow = "clipboard-write";
     iframe.sandbox =
-      "allow-same-origin allow-popups allow-scripts allow-forms allow-popups-to-escape-sandbox";
+      "allow-same-origin allow-popups allow-scripts allow-forms allow-popups-to-escape-sandbox allow-storage-access-by-user-activation";
     $iframeContainer.innerHTML = "";
     $iframeContainer.appendChild(iframe);
   }
